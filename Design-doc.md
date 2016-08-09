@@ -26,6 +26,10 @@ Wiki-style links.
 
 In-note table of contents.
 
+## Architecture
+
+Probably all javascript, i.e. no need for a Python backend.
+
 ## Other notes
 
 Chrome seems to be able to open any website as a stand-alone-app - basically the same as a browser window, but without tabs, URL bar, etc.
